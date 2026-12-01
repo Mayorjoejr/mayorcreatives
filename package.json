@@ -1,0 +1,14 @@
+{
+  "name": "mayorcreatives",
+  "private": true,
+  "scripts": {
+    "build": "next build && node scripts/publish.mjs",
+    "dev": "node scripts/preview.mjs",
+    "generate": "node scripts/static.mjs"
+  },
+  "dependencies": {
+    "next": "^16.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
