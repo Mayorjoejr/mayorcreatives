@@ -1,0 +1,7 @@
+# Source audit and editorial decisions
+
+Reviewed all 143 Drive items. The folder contained 140 project images, two review images and one Aurora fashion storefront recording. The inventory maps the original names and Drive IDs to 32 design studies across 15 industry niches. Screens with identical filenames were compared visually. Three byte-identical exports share their original media reference. One veterinary-labelled image only showed phone lock screens and was excluded. The children’s fashion files use mobile-app filenames, but the actual content is wide desktop storefront imagery, so they appear under Websites. The project folder’s inconsistent “Wesite” spelling and IMG_072 prefixes were normalised during grouping.
+
+The first review displayed on the site comes from “REVIEWS FROM PAST CIENT 2” and is quoted without client details. The other screenshot names Tolani, whose role in the studio has not been established, so the second review has no public attribution. Aurora is identified as a recorded design walkthrough. The locally hosted video uses a smaller silent encode of the visuals. The portrait preserves the original studio credit.
+
+Use cases describe plausible visitor tasks based on the actual interfaces. Sections headed “What to test” identify suggested measurements. No revenue, conversion uplift, launch status, client identity or project dates were inferred from screenshots. Before-and-after content is labeled as a conceptual demonstration. The business owner cleared project designs, portrait, reviews and showreel for this public repository.

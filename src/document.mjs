@@ -1,0 +1,7 @@
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
+export function metadata(p){
+const base=(process.env.SITE_URL||(process.env.VERCEL_PROJECT_PRODUCTION_URL?'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL:'')).replace(/\/$/,'');
+const url=base+(p.path?'/'+p.path+'/':'/');const social=base+'/public/media/'+p.share;
+return {base,url,social,schema:JSON.stringify({'@context':'https://schema.org','@type':p.path.startsWith('work/')?'CreativeWork':p.path.startsWith('services/')?'Service':'WebPage',name:p.title,description:p.desc,...(base?{url}:{}),creator:{'@type':'Organization',name:'MayorCreatives'}})}
+}
+export function documentHTML(p){const m=metadata(p);return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(p.title)}</title><meta name="description" content="${esc(p.desc)}"><meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:type" content="website"><meta property="og:image" content="${m.social}">${m.base?'<link rel="canonical" href="'+m.url+'">':''}<script type="application/ld+json">${m.schema}</script><link rel="icon" href="/public/icon.svg"><link rel="stylesheet" href="/public/studio.css"><script defer src="/public/studio.js"></script></head><body>${p.html}</body></html>`}

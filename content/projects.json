@@ -1,0 +1,523 @@
+[
+  {
+    "slug": "mornride",
+    "title": "Mornride",
+    "niche": "Cycling & mobility",
+    "service": "Mobile apps",
+    "cover": "mornride-79.webp",
+    "gallery": [
+      "mornride-79.webp",
+      "mornride-78.webp",
+      "mornride-80.webp",
+      "mornride-81.webp"
+    ],
+    "question": "How does a rider move from comparing bikes to choosing one for the trail?",
+    "approach": "The catalogue puts bike imagery and prices side by side. Product details keep the colour choice, rating and purchase control within reach. The riding screens use the same lime accent for route information.",
+    "measure": "Test whether riders can compare two models and select the intended colour."
+  },
+  {
+    "slug": "aurora",
+    "title": "Aurora",
+    "niche": "Fashion & retail",
+    "service": "Websites",
+    "cover": "aurora-poster.webp",
+    "gallery": [
+      "aurora.mp4"
+    ],
+    "question": "How does a fashion store introduce its collection while keeping individual pieces easy to find?",
+    "approach": "The recorded storefront moves from campaign photography to category tiles, product cards and editorial recommendations. Each shift changes the scale of the imagery.",
+    "measure": "Observe how quickly a shopper can find a particular garment from the homepage."
+  },
+  {
+    "slug": "ai-voice",
+    "title": "AI Voice Chat",
+    "niche": "AI & productivity",
+    "service": "Mobile apps",
+    "cover": "ai-voice-19.webp",
+    "gallery": [
+      "ai-voice-19.webp",
+      "ai-voice-18.webp",
+      "ai-voice-20.webp"
+    ],
+    "question": "How can a voice interface make listening and responding legible?",
+    "approach": "A dark canvas isolates the voice control. Blue highlights and a waveform distinguish the active conversation from surrounding tools.",
+    "measure": "Check whether first-time users recognise when to speak."
+  },
+  {
+    "slug": "nutrition",
+    "title": "Family meal planning",
+    "niche": "Food & nutrition",
+    "service": "Websites",
+    "cover": "nutrition-51.webp",
+    "gallery": [
+      "nutrition-51.webp",
+      "nutrition-50.webp",
+      "nutrition-52.webp",
+      "nutrition-53.webp"
+    ],
+    "question": "How can parents find a meal idea and then the advice behind it?",
+    "approach": "Recipe photography leads into grouped meal ideas. Separate editorial cards make longer reading accessible without crowding the recipe grid.",
+    "measure": "Ask a parent to find a suitable recipe and one related article."
+  },
+  {
+    "slug": "fitness",
+    "title": "Training companion",
+    "niche": "Fitness & wellness",
+    "service": "Mobile apps",
+    "cover": "fitness-86.webp",
+    "gallery": [
+      "fitness-86.webp",
+      "fitness-82.webp",
+      "fitness-83.webp",
+      "fitness-84.webp",
+      "fitness-85.webp"
+    ],
+    "question": "What does an athlete need at a glance during a session?",
+    "approach": "Dark training screens give distance and progress large numeric treatments. Lime highlights link workout selection with session feedback.",
+    "measure": "Test recognition of active session metrics during a timed task."
+  },
+  {
+    "slug": "property",
+    "title": "Property finder",
+    "niche": "Real estate",
+    "service": "Mobile apps",
+    "cover": "property-75.webp",
+    "gallery": [
+      "property-75.webp",
+      "property-73.webp",
+      "property-74.webp",
+      "property-76.webp",
+      "property-77.webp"
+    ],
+    "question": "How can a home search move from browsing to evaluating a location?",
+    "approach": "Photo-led listings, mapped locations and compact cards give the same inventory several entry points.",
+    "measure": "Measure success locating a listing that meets a stated neighbourhood preference."
+  },
+  {
+    "slug": "food-delivery",
+    "title": "Multi-restaurant ordering",
+    "niche": "Food & nutrition",
+    "service": "Mobile apps",
+    "cover": "food-delivery-46.webp",
+    "gallery": [
+      "food-delivery-46.webp",
+      "food-delivery-39.webp",
+      "food-delivery-41.webp",
+      "food-delivery-42.webp",
+      "food-delivery-45.webp",
+      "food-delivery-47.webp"
+    ],
+    "question": "How can a diner move between restaurant discovery, dish selection and checkout?",
+    "approach": "Photo-led menus support scanning. Separate item, order and confirmation screens mark the transition from exploring food to placing an order.",
+    "measure": "Test whether diners can retrieve their order summary before checkout."
+  },
+  {
+    "slug": "optician",
+    "title": "Optician appointments",
+    "niche": "Health & care",
+    "service": "Mobile apps",
+    "cover": "optician-23.webp",
+    "gallery": [
+      "optician-23.webp",
+      "optician-21.webp",
+      "optician-22.webp",
+      "optician-24.webp"
+    ],
+    "question": "How can a patient connect eyewear discovery with booking care?",
+    "approach": "Illustrated introductory screens establish context before frame browsing and appointment forms. The schedule and contact steps use focused layouts.",
+    "measure": "Test how easily a patient identifies the next booking step."
+  },
+  {
+    "slug": "electric-mobility",
+    "title": "EV sales & charging",
+    "niche": "Automotive",
+    "service": "Mobile apps",
+    "cover": "electric-mobility-2.webp",
+    "gallery": [
+      "electric-mobility-2.webp",
+      "electric-mobility-0.webp",
+      "electric-mobility-1.webp",
+      "electric-mobility-3.webp"
+    ],
+    "question": "How can drivers assess a vehicle and plan a charge?",
+    "approach": "Vehicle imagery anchors the car views while charging status, routes and monitoring use distinct task-specific screens.",
+    "measure": "Test recognition of charging status and route selection."
+  },
+  {
+    "slug": "dealership",
+    "title": "Dealership catalogue",
+    "niche": "Automotive",
+    "service": "Mobile apps",
+    "cover": "dealership-25.webp",
+    "gallery": [
+      "dealership-25.webp",
+      "dealership-4.webp",
+      "dealership-5.webp",
+      "dealership-6.webp"
+    ],
+    "question": "How can a buyer shortlist cars without losing the specifications?",
+    "approach": "Vehicle cards lead into detail views with prominent photography, grouped specifications and price information.",
+    "measure": "Ask a buyer to compare two vehicle options."
+  },
+  {
+    "slug": "coffee",
+    "title": "Coffee ordering",
+    "niche": "Food & nutrition",
+    "service": "Mobile apps",
+    "cover": "coffee-10.webp",
+    "gallery": [
+      "coffee-10.webp",
+      "coffee-9.webp",
+      "coffee-11.webp"
+    ],
+    "question": "How can someone personalise a coffee and track its arrival?",
+    "approach": "A photo-led menu leads to individual drinks. A separate tracking screen makes the delivery location visible.",
+    "measure": "Observe item selection through delivery tracking."
+  },
+  {
+    "slug": "transport",
+    "title": "Vehicle discovery",
+    "niche": "Automotive",
+    "service": "Mobile apps",
+    "cover": "transport-26.webp",
+    "gallery": [
+      "transport-26.webp",
+      "transport-12.webp",
+      "transport-27.webp"
+    ],
+    "question": "How can a driver switch between finding a vehicle and locating it?",
+    "approach": "Catalogue cards and vehicle imagery work alongside map-based navigation and route views.",
+    "measure": "Test the transition from browsing cars to reading a route."
+  },
+  {
+    "slug": "pet-care",
+    "title": "Pet care & veterinary services",
+    "niche": "Health & care",
+    "service": "Mobile apps",
+    "cover": "pet-care-15.webp",
+    "gallery": [
+      "pet-care-15.webp",
+      "pet-care-14.webp",
+      "pet-care-16.webp",
+      "pet-care-17.webp"
+    ],
+    "question": "How can a pet owner locate care and recognise the right provider?",
+    "approach": "Pet profiles, nearby services and practitioner details divide a complex care search into recognisable steps.",
+    "measure": "Measure completion of a provider lookup."
+  },
+  {
+    "slug": "drone",
+    "title": "Drone control",
+    "niche": "Technology",
+    "service": "Mobile apps",
+    "cover": "drone-29.webp",
+    "gallery": [
+      "drone-29.webp",
+      "drone-28.webp",
+      "drone-30.webp"
+    ],
+    "question": "How can operators distinguish equipment selection from flight planning?",
+    "approach": "Dark equipment views foreground the aircraft while a lighter route map offers spatial context.",
+    "measure": "Test identification of the selected drone and its planned route."
+  },
+  {
+    "slug": "fashion-web",
+    "title": "Fashion storefront",
+    "niche": "Fashion & retail",
+    "service": "Websites",
+    "cover": "fashion-web-34.webp",
+    "gallery": [
+      "fashion-web-34.webp",
+      "fashion-web-31.webp",
+      "fashion-web-32.webp",
+      "fashion-web-33.webp"
+    ],
+    "question": "How should a fashion catalogue support both discovery and comparison?",
+    "approach": "Editorial outfit photography opens the collection. Product grids then give shoppers a consistent way to scan pieces.",
+    "measure": "Measure success finding a product from a collection."
+  },
+  {
+    "slug": "kids-fashion",
+    "title": "Children’s fashion storefront",
+    "niche": "Fashion & retail",
+    "service": "Websites",
+    "cover": "kids-fashion-37.webp",
+    "gallery": [
+      "kids-fashion-37.webp",
+      "kids-fashion-35.webp",
+      "kids-fashion-36.webp",
+      "kids-fashion-38.webp"
+    ],
+    "question": "How can parents browse seasonal children’s collections?",
+    "approach": "Wide campaign imagery gives way to collection tiles and a trending product grid. Parent stories sit in a separate editorial area.",
+    "measure": "Test navigation from campaign to seasonal collection."
+  },
+  {
+    "slug": "plants",
+    "title": "Plant shopping & care",
+    "niche": "Home & garden",
+    "service": "Mobile apps",
+    "cover": "plants-48.webp",
+    "gallery": [
+      "plants-48.webp",
+      "plants-49.webp"
+    ],
+    "question": "How can plant shoppers evaluate a species before buying?",
+    "approach": "Botanical photography, a sparse catalogue and structured care details bring plant selection and care into the same journey.",
+    "measure": "Ask a shopper to identify a plant and find its care requirements."
+  },
+  {
+    "slug": "social",
+    "title": "Social connection",
+    "niche": "Social & entertainment",
+    "service": "Mobile apps",
+    "cover": "social-61.webp",
+    "gallery": [
+      "social-61.webp",
+      "social-54.webp",
+      "social-55.webp",
+      "social-56.webp",
+      "social-57.webp",
+      "social-58.webp",
+      "social-59.webp",
+      "social-60.webp"
+    ],
+    "question": "How can discovery lead naturally into a conversation?",
+    "approach": "Media discovery, contact lists, messaging and call views offer distinct stages in the social experience.",
+    "measure": "Test moving from a profile to a conversation."
+  },
+  {
+    "slug": "music-light",
+    "title": "Music discovery",
+    "niche": "Social & entertainment",
+    "service": "Mobile apps",
+    "cover": "music-light-63.webp",
+    "gallery": [
+      "music-light-63.webp",
+      "music-light-62.webp"
+    ],
+    "question": "How can listeners move from browsing to playback?",
+    "approach": "Light collection lists and a dedicated player give discovery and listening different visual priorities.",
+    "measure": "Observe how quickly a listener can identify the active track."
+  },
+  {
+    "slug": "furniture",
+    "title": "Furniture shopping",
+    "niche": "Home & garden",
+    "service": "Mobile apps",
+    "cover": "furniture-67.webp",
+    "gallery": [
+      "furniture-67.webp",
+      "furniture-64.webp",
+      "furniture-65.webp",
+      "furniture-66.webp",
+      "furniture-68.webp",
+      "furniture-69.webp",
+      "furniture-70.webp",
+      "furniture-71.webp",
+      "furniture-72.webp"
+    ],
+    "question": "How can buyers compare furniture and keep track of their chosen products?",
+    "approach": "Category browsing and product details lead into cart and account views. A muted palette gives each furniture image room.",
+    "measure": "Test finding an item and reviewing its selection."
+  },
+  {
+    "slug": "hostel",
+    "title": "Hostel booking",
+    "niche": "Travel & hospitality",
+    "service": "Mobile apps",
+    "cover": "hostel-87.webp",
+    "gallery": [
+      "hostel-87.webp",
+      "hostel-88.webp",
+      "hostel-89.webp",
+      "hostel-90.webp"
+    ],
+    "question": "How can a traveller compare accommodation before reserving?",
+    "approach": "Accommodation cards and large property photographs lead into details with prominent booking controls.",
+    "measure": "Test retrieval of the details needed for a booking decision."
+  },
+  {
+    "slug": "learning",
+    "title": "Learning companion",
+    "niche": "Education",
+    "service": "Mobile apps",
+    "cover": "learning-93.webp",
+    "gallery": [
+      "learning-93.webp",
+      "learning-91.webp",
+      "learning-92.webp",
+      "learning-94.webp",
+      "learning-95.webp"
+    ],
+    "question": "How can learners pick a course and track their progress?",
+    "approach": "Course discovery connects to individual lessons, assessments and a progress view.",
+    "measure": "Test finding a course and identifying its next activity."
+  },
+  {
+    "slug": "rail",
+    "title": "Train ticket booking",
+    "niche": "Travel & hospitality",
+    "service": "Mobile apps",
+    "cover": "rail-102.webp",
+    "gallery": [
+      "rail-102.webp",
+      "rail-96.webp",
+      "rail-97.webp",
+      "rail-98.webp",
+      "rail-99.webp",
+      "rail-100.webp",
+      "rail-101.webp"
+    ],
+    "question": "How can a passenger move confidently through a ticket purchase?",
+    "approach": "Route search, seat selection and confirmation occupy separate screens with consistent actions.",
+    "measure": "Measure completion of a booking scenario and recovery from an error."
+  },
+  {
+    "slug": "wellness",
+    "title": "Fitness coaching",
+    "niche": "Fitness & wellness",
+    "service": "Mobile apps",
+    "cover": "wellness-108.webp",
+    "gallery": [
+      "wellness-108.webp",
+      "wellness-103.webp",
+      "wellness-104.webp",
+      "wellness-105.webp",
+      "wellness-106.webp",
+      "wellness-107.webp"
+    ],
+    "question": "How can onboarding lead into an ongoing coaching relationship?",
+    "approach": "Goal-setting screens collect preferences before the interface shifts to workouts, progress and messaging.",
+    "measure": "Observe whether users can locate their next workout and contact a coach."
+  },
+  {
+    "slug": "agriculture",
+    "title": "Farm equipment exchange",
+    "niche": "Agriculture",
+    "service": "Mobile apps",
+    "cover": "agriculture-111.webp",
+    "gallery": [
+      "agriculture-111.webp",
+      "agriculture-109.webp",
+      "agriculture-110.webp",
+      "agriculture-112.webp",
+      "agriculture-113.webp"
+    ],
+    "question": "How can farmers discover equipment and connect with sellers?",
+    "approach": "Equipment browsing, community posts and profile views organise a broad farming marketplace into recognisable tasks.",
+    "measure": "Test discovery of relevant equipment and seller details."
+  },
+  {
+    "slug": "restaurant",
+    "title": "Restaurant ordering",
+    "niche": "Food & nutrition",
+    "service": "Mobile apps",
+    "cover": "restaurant-115.webp",
+    "gallery": [
+      "restaurant-115.webp",
+      "restaurant-114.webp",
+      "restaurant-116.webp",
+      "restaurant-117.webp",
+      "restaurant-118.webp",
+      "restaurant-119.webp",
+      "restaurant-120.webp"
+    ],
+    "question": "How can diners assess a dish before adding it to their order?",
+    "approach": "Food imagery, ratings and menu details support selection. Order and account screens keep logistics separate from discovery.",
+    "measure": "Test finding a dish and reviewing an order."
+  },
+  {
+    "slug": "home-decor",
+    "title": "Sofeely home décor",
+    "niche": "Home & garden",
+    "service": "Mobile apps",
+    "cover": "home-decor-123.webp",
+    "gallery": [
+      "home-decor-123.webp",
+      "home-decor-121.webp",
+      "home-decor-122.webp"
+    ],
+    "question": "How can shoppers browse furnishings by type and see them in context?",
+    "approach": "Category icons support direct browsing while the room imagery gives individual pieces a lived-in context.",
+    "measure": "Test navigation from a furniture type to a matching piece."
+  },
+  {
+    "slug": "clothing",
+    "title": "Fashion marketplace",
+    "niche": "Fashion & retail",
+    "service": "Mobile apps",
+    "cover": "clothing-125.webp",
+    "gallery": [
+      "clothing-125.webp",
+      "clothing-124.webp",
+      "clothing-126.webp",
+      "clothing-127.webp"
+    ],
+    "question": "How can clothing discovery and account management coexist on mobile?",
+    "approach": "A fashion-led introduction gives way to compact product lists and focused account screens.",
+    "measure": "Test product discovery and return to account settings."
+  },
+  {
+    "slug": "music-dark",
+    "title": "Music streaming & downloads",
+    "niche": "Social & entertainment",
+    "service": "Mobile apps",
+    "cover": "music-dark-129.webp",
+    "gallery": [
+      "music-dark-129.webp",
+      "music-dark-128.webp",
+      "music-dark-130.webp",
+      "music-dark-131.webp",
+      "music-dark-132.webp"
+    ],
+    "question": "How can listeners find artists and manage their library?",
+    "approach": "Dark catalogue, artist and playlist views give album art prominence while navigation remains consistent.",
+    "measure": "Test moving from a discovered artist to a saved track."
+  },
+  {
+    "slug": "travel",
+    "title": "Travel discovery",
+    "niche": "Travel & hospitality",
+    "service": "Mobile apps",
+    "cover": "travel-135.webp",
+    "gallery": [
+      "travel-135.webp",
+      "travel-133.webp",
+      "travel-134.webp"
+    ],
+    "question": "How can travellers move from inspiration to an actionable itinerary?",
+    "approach": "Destination imagery leads into place cards, travel information and account entry.",
+    "measure": "Ask a traveller to identify a destination and inspect its details."
+  },
+  {
+    "slug": "finance",
+    "title": "Personal finance",
+    "niche": "Finance",
+    "service": "Mobile apps",
+    "cover": "finance-136.webp",
+    "gallery": [
+      "finance-136.webp",
+      "finance-137.webp",
+      "finance-138.webp"
+    ],
+    "question": "How can someone understand a balance and recent activity quickly?",
+    "approach": "Blue account summaries, transaction lists and trend charts present an overview before detailed activity.",
+    "measure": "Test whether users can identify a balance and locate a specific transaction."
+  },
+  {
+    "slug": "dating",
+    "title": "Dating & social discovery",
+    "niche": "Social & entertainment",
+    "service": "Mobile apps",
+    "cover": "dating-140.webp",
+    "gallery": [
+      "dating-140.webp",
+      "dating-139.webp",
+      "dating-141.webp"
+    ],
+    "question": "How can someone move from account setup to finding a connection?",
+    "approach": "Profile setup, match preferences and contact lists frame a progression from introduction to discovery.",
+    "measure": "Test whether first-time users can set preferences and locate a match."
+  }
+]
